@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://zohaibullah.vercel.app/sitemap.xml
+Sitemap: https://zohaibullah19.github.io/zohaibullah-portfolio/sitemap.xml
